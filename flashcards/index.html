@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flashcards | AI-200 Practice Lab</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#cards">Skip to cards</a>
+<header class="top">
+  <div class="wrap row">
+    <div>
+      <div class="eyebrow">AI-200 · Practice lab · unofficial</div>
+      <h1>Concept flashcards</h1>
+    </div>
+    <a class="headerLink" href="../">Back to practice</a>
+  </div>
+</header>
+<noscript><p class="wrap">This page needs JavaScript.</p></noscript>
+<main class="wrap" id="main">
+  <p id="summary" class="quiet" role="status"></p>
+  <div class="filters" role="search">
+    <label>Search<input id="q" type="search" placeholder="e.g. sentinel, innerunique, AcrPull" autocomplete="off"></label>
+    <label>Domain<select id="fd"><option value="">All domains</option></select></label>
+    <label>Objective<select id="fs"><option value="">All objectives</option></select></label>
+    <label>Status<select id="fst">
+      <option value="">Any</option><option value="new">Not seen yet</option><option value="seen">Seen</option>
+      <option value="applied">Applied correctly later</option><option value="due">Due for review</option></select></label>
+  </div>
+  <p><button type="button" id="expandAll" class="small">Expand all</button> <button type="button" id="collapseAll" class="small">Collapse all</button> <span id="count" class="quiet" aria-live="polite"></span></p>
+  <div id="cards" class="cards" tabindex="-1"></div>
+</main>
+<footer class="wrap"><p>Original study notes, checked against Microsoft Learn. Not affiliated with Microsoft. “Seen” means you viewed the explanation; “applied” means you later answered a fresh scenario correctly and confidently.</p></footer>
+<script src="../data/blueprint.js"></script>
+<script src="../data/cases.js"></script>
+<script src="../data/q-d1.js"></script>
+<script src="../data/q-d2.js"></script>
+<script src="../data/q-d3.js"></script>
+<script src="../data/q-d4.js"></script>
+<script src="../data/cards.js"></script>
+<script src="../assets/core.js"></script>
+<script src="../assets/flashcards.js"></script>
+</body>
+</html>
